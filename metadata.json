@@ -1,0 +1,8 @@
+{
+  "name": "Remix ECHO ABYSS — 音波ステルスアクション",
+  "description": "暗闇の洞窟を音波（エコー）の反響だけで進んでいく2D横スクロール・ステルスアクションゲーム。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
